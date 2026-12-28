@@ -1,0 +1,4 @@
+2026-12-28 08:15:02 [ERROR] Database timeout on Ticket #102
+2026-12-28 08:45:11 [ERROR] Failed to send SMTP email notification for Ticket #103
+2026-12-28 09:18:40 [ERROR] Authentication failed for user_guest from 192.168.1.45
+2026-12-28 09:30:00 [ERROR] Tolong kaki saya sakit
